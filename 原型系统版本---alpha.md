@@ -23,3 +23,15 @@
 * 汇总配流结果
 
 ## 结果抽样
+上地进出站量
+
+<img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0.png" width = "30%" 
+ align=center />
+
+上地-五道口断面
+
+<img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0_%E4%BA%94%E9%81%93%E5%8F%A3.png" width = "50%" align=center />
+
+上地-西二旗断面
+
+<img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0_%E8%A5%BF%E4%BA%8C%E6%97%97.png" width = "50%" align=center />
