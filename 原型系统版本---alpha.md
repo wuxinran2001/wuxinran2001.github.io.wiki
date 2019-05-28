@@ -35,3 +35,9 @@
 上地-西二旗断面
 
 <img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0_%E8%A5%BF%E4%BA%8C%E6%97%97.png" width = "50%" align=center />
+
+## 性能测试
+条数 | 用时 
+-|-
+200w | 50 min |
+400w | 2 hour |
