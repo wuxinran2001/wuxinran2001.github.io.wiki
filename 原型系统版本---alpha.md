@@ -25,7 +25,7 @@
 ## 结果抽样
 上地进出站量
 
-<img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0.png" width = "30%" 
+<img src="https://github.com/wuxinran2001/wuxinran2001.github.io/blob/master/%E4%B8%8A%E5%9C%B0.png" width = "50%" 
  align=center />
 
 上地-五道口断面
